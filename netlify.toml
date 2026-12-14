@@ -1,2 +1,8 @@
 [functions]
   directory = "netlify/functions"
+# Alta de WhatsApp de clientes: la sirve el servicio varka-conecta del VPS
+[[redirects]]
+  from = "/conectar-whatsapp/*"
+  to = "https://varka-conecta.qonisd.easypanel.host/conectar-whatsapp/:splat"
+  status = 200
+  force = true
